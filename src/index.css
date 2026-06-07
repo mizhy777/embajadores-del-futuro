@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-space-deep: #061B3A;
+  --color-tech-blue: #0E4EA8;
+  --color-tech-light: #aec6ff;
+  --color-energy-orange: #FF7A00;
+  --color-energy-dark: #cc6100;
+
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-float: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #061b3a;
+  color: #e2e2e2;
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #061b3a;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Root container */
+#root {
+  min-height: 100vh;
+  position: relative;
+  z-index: 10;
+}
+
+/* Canvas rendering fix */
+canvas {
+  display: block;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030d1d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0e4ea8;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #aec6ff;
+}
+
+/* Glassmorphism */
+.glass-panel {
+  background: rgba(14, 78, 168, 0.08);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(174, 198, 255, 0.15);
+}
+
+.glass-panel-heavy {
+  background: rgba(6, 27, 58, 0.85);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  border: 1px solid rgba(174, 198, 255, 0.25);
+}
+
+.text-glow-orange {
+  text-shadow: 0 0 12px rgba(255, 122, 0, 0.6);
+}
+
+.text-glow-blue {
+  text-shadow: 0 0 12px rgba(174, 198, 255, 0.6);
+}
+
+.box-glow-blue {
+  box-shadow: 0 0 25px rgba(14, 78, 168, 0.3);
+}
+
+.box-glow-orange {
+  box-shadow: 0 0 25px rgba(255, 122, 0, 0.35);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Embajadores del Futuro",
+  "description": "Iniciativa para llevar a 20 niños de zonas rurales del Norte de Santander, Colombia, al Kennedy Space Center de la NASA para inspirar a la próxima generación de líderes STEM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
